@@ -21,6 +21,8 @@ Mentioned below are the steps to follow for adding MdotM Android SDK to your And
 
 * Copy the downloaded MdotM-Android-SDK-3.6.0.jar SDK file into your Eclipse `libs` folder. Once added, add this file to the build path.
 
+![Adding Android SDK](http://cdn.mdotm.com/sdk/Android_Sample_App/AddingSDK.png)
+
 ## Step 3: Modify your Android Manifest
 
 * Define the following activities in the <code>AndroidManifest.xml</code> file
@@ -233,6 +235,8 @@ Mentioned below are the steps to access and setup the sample application:
 
 * [Download the SDK from GitHub](https://github.com/MdotMAds/Android-SDK) and import into your workspace.
 * Set `google-play-service.lib` as a library project as shown in the screenshot below
+
+![Sampleapp Eclipse Screenshot](http://cdn.mdotm.com/sdk/Android_Sample_App/Sampleapp_screenshot_eclipse.png)
 
 # Support
 
