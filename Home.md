@@ -2,7 +2,7 @@
 
 The MdotM Android SDK enables high volume Android publishers to earn high CPMs via highly engaging display interstitials, video Ads and rewarded video Ads. Banner formats have been deprecated as of version 3.5 along with framed and styled ads.
 
-* Current MdotM SDK Version: 3.6.0 (October 9, 2015 Release)
+* Current MdotM SDK Version: 3.6.1 (November 19, 2015 Release)
 * Android Version Support: 2.2+
 * Supported formats: Display Interstitials, Video Ads, Rewarded Video Ads
 * Supported Setups: Standalone SDK, Google AdMob, Twitter MoPub, Yahoo Flurry, Unity, PhoneGap, ANE
@@ -19,7 +19,7 @@ Mentioned below are the steps to follow for adding MdotM Android SDK to your And
 
 ## Step 2: Add MdotM Android SDK to your project 
 
-* Copy the downloaded MdotM-Android-SDK-3.6.0.jar SDK file into your Eclipse `libs` folder. Once added, add this file to the build path.
+* Copy the downloaded MdotM-Android-SDK-3.6.1.jar SDK file into your Eclipse `libs` folder. Once added, add this file to the build path.
 
 ![Adding Android SDK](http://cdn.mdotm.com/sdk/Android_Sample_App/AddingSDK.png)
 
