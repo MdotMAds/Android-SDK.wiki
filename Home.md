@@ -194,7 +194,7 @@ via the `registerView` call, which makes the whole view clickable.
 * To re-use the view to show different ads over time, call <code>unregisterView</code>
 before registering the same view with a different instance of <code>MdotMNativeAd</code>.
 
-    nativeAd.unregisterView(nativeAdContainer);                                                                                     
+    nativeAd.get(0).unregisterView(nativeAdContainer);                                                                                     
 
 Email sdksupport@mdotm.com for a Sample Application for Native Ads.
 
