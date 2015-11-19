@@ -138,7 +138,7 @@ Set up `MdotMAdRequest` and put in your appkey that you set up on the MdotM web 
 
 and set up the following MdotMAdEventListeners for when a native ad is received
 
-    public void onReceiveNativeAd(MdotMNativeAd *nativeAd);                                                                        
+    public void onReceiveNativeAd(ArrayList<MdotMNativeAd> nativeAd);                                                                        
 
 and when an ad fails to load:
 
@@ -154,22 +154,20 @@ Pass your MdotMAdEventListeners and request object:
 
 Implement the key listener functions that are invoked when an ad has loaded.  When a native ad loads, it is ready to be shown in your app.  This can be done in the first listener as follows:
 
-    public void onReceiveNativeAd(MdotMNativeAd *nativeAd)
+    public void onReceiveNativeAd(ArrayList<MdotMNativeAd> nativeAd)
     {
-       String title = nativeAd.getTitle();
-       Image coverImage = nativeAd.getCoverImage();
-       Image icon = nativeAd.getIcon();
-       String callToAction = nativeAd.getCallToAction();
-       String body = nativeAd.getBody();
+       String title = nativeAd.get(0).getTitle();
+       String body = nativeAd.get(0).getBody();
  
        // Add code here to create a custom view that uses the ad properties
        LinearLayout nativeAdContainer = new LinearLayout(this);
        TextView titleLabel = new TextView(this);
+       ImageView profileIconImageView=new ImageView(this);
        titleLabel.setText(titleForAd);
        nativeAdContainer.addView(titleLabel);
  
-       // Load the cover image into an ImageView using an helper function
-       NativeAd.downloadAndDisplayImage(coverImage, someImageView);
+       // Load the cover image and icon into an ImageView using an helper function
+       nativeAd.get(0).displayImage(nativeAd.get(0).getIcon(),profileIconImageView, mContext);
        ...
  
        // Add the ad to your layout
@@ -177,7 +175,9 @@ Implement the key listener functions that are invoked when an ad has loaded.  Wh
        mainContainer.addView(nativeAdContainer);
 
        // Register the native ad view with the native ad instance
-       nativeAd.registerView(nativeAdContainer);
+       nativeAd.get(0).registerView(nativeAdContainer,nativeAd.get(randomnativead),activity);
+ 
+
      }
 
 The following `MdotMNativeAd` properties will always have values:
@@ -194,7 +194,7 @@ via the `registerView` call, which makes the whole view clickable.
 * To re-use the view to show different ads over time, call <code>unregisterView</code>
 before registering the same view with a different instance of <code>MdotMNativeAd</code>.
 
-    nativeAd.unregisterView(nativeAdView);                                                                                     
+    nativeAd.unregisterView(nativeAdContainer);                                                                                     
 
 Email sdksupport@mdotm.com for a Sample Application for Native Ads.
 
