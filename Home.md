@@ -59,7 +59,7 @@ Optionally, add the following permissions to get the cache Ads and to identify t
 
 ## Step 4: Initialize the SDK
 
-Create an instance of `MdotMAdRequest` and put in your appkey that you set up on the MdotM website:
+Create an instance of `MdotMAdRequest` and put in your appkey that you set up on the CrossChannel website:
 
     MdotMAdRequest request = new MdotMAdRequest();
     request.setAppKey("[INSERT_APP_KEY]");
@@ -126,7 +126,7 @@ CrossChannel's Native Ad SDK enables high volume publishers to maximize user exp
 
 ### Set up the parameter values for `MdotMAdRequest`
 
-Set up `MdotMAdRequest` and put in your appkey that you set up on the MdotM web site
+Set up `MdotMAdRequest` and put in your appkey that you set up on the CrossChannel web site
 
     MdotMAdRequest request = new MdotMAdRequest();
     request.setAppKey("[INSERT_APP_KEY]");
@@ -196,7 +196,7 @@ before registering the same view with a different instance of <code>MdotMNativeA
 
     nativeAd.get(0).unregisterView(nativeAdContainer);                                                                                     
 
-Email sdksupport@mdotm.com for a Sample Application for Native Ads.
+Email sdksupport@CrossChannel.com for a Sample Application for Native Ads.
 
 
 # Testing and Troubleshooting 
@@ -229,7 +229,7 @@ When you are done testing, revert back to:
 
 ## Sample Application 
 
-Our sample application provide fully working examples of the MdotM Android SDK for displaying Interstitials, Videos and Rewarded Video Ads.
+Our sample application provide fully working examples of the CrossChannel Android SDK for displaying Interstitials, Videos and Rewarded Video Ads.
 
 Mentioned below are the steps to access and setup the sample application:
 
