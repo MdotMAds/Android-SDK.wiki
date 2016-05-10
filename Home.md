@@ -1,23 +1,23 @@
 # Overview
 
-The MdotM Android SDK enables high volume Android publishers to earn high CPMs via highly engaging display interstitials, video Ads and rewarded video Ads. Banner formats have been deprecated as of version 3.5 along with framed and styled ads.
+The CrossChannel Android SDK enables high volume Android publishers to earn high CPMs via highly engaging display interstitials, video Ads and rewarded video Ads. Banner formats have been deprecated as of version 3.5 along with framed and styled ads.
 
-* Current MdotM SDK Version: 3.6.2 (November 19, 2015 Release)
+* Current CrossChannel SDK Version: 3.6.2 (November 19, 2015 Release)
 * Android Version Support: 2.2+
 * Supported formats: Display Interstitials, Video Ads, Rewarded Video Ads
 * Supported Setups: Standalone SDK, Google AdMob, Twitter MoPub, Yahoo Flurry, Unity, PhoneGap, ANE
 
-# How to add the MdotM Android SDK to your Android application
+# How to add the CrossChannel Android SDK to your Android application
 
-Mentioned below are the steps to follow for adding MdotM Android SDK to your Android application and to initialize the SDK
+Mentioned below are the steps to follow for adding CrossChannel Android SDK to your Android application and to initialize the SDK
 
-## Step 1: Getting started with MdotM 
+## Step 1: Getting started with CrossChannel 
 
-* [Sign up on the MdotM web site](http://platform.mdotm.com/page/register/publisher)
-* [Create App Key](http://platform.mdotm.com/account/sites)
-* [Download MdotM Android SDK from Github](https://github.com/MdotMAds/Android-SDK)
+* [Sign up on the CrossChannel web site](http://platform.CrossChannel.com/page/register/publisher)
+* [Create App Key](http://platform.CrossChannel.com/account/sites)
+* [Download CrossChannel Android SDK from Github](https://github.com/MdotMAds/Android-SDK)
 
-## Step 2: Add MdotM Android SDK to your project 
+## Step 2: Add CrossChannel Android SDK to your project 
 
 * Copy the downloaded MdotM-Android-SDK-3.6.2.jar SDK file into your Eclipse `libs` folder. Once added, add this file to the build path.
 
@@ -122,7 +122,7 @@ The additional `reward` parameter should be used in applications where multiple 
 
 ## Native Ads 
 
-MdotM's Native Ad SDK enables high volume publishers to maximize user experience and monetization performance.
+CrossChannel's Native Ad SDK enables high volume publishers to maximize user experience and monetization performance.
 
 ### Set up the parameter values for `MdotMAdRequest`
 
@@ -240,4 +240,4 @@ Mentioned below are the steps to access and setup the sample application:
 
 # Support
 
-Email sdksupport@mdotm.com for assistance - we are happy to help!
+Email sdksupport@CrossChannel.com for assistance - we are happy to help!
